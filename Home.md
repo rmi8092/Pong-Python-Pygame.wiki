@@ -1,0 +1,3 @@
+Para el desarrollo de este juego me he basado en el tutorial que nos ofrece la web razonartificial.com, implementando algunas novedades para evitar bugs:
+- Tras choque de la bola con las paredes verticales si no escapaba libre sino que rebotaba de nuevo con la pala se contabilizaban tantos puntos como veces rebotara hasta su escape hacia el campo contrario. Para solventar esto se ha obligado a comenzar una nueva jugada desde el centro del campo inmediatamente tras cada gol conseguido.
+- Cuando el jugador alcanza los 5 puntos la velocidad de la bola aumenta, para simular un cambio a nivel superior del juego.
